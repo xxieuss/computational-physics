@@ -9,6 +9,8 @@ The repository explores physical modeling, numerical methods, data processing, a
 ### Mechanics
 
 - [Projectile Motion](mechanics/projectile_motion.py) — simulation of two-dimensional projectile motion under constant gravity.
+- [Free Fall with Euler Methods](mechanics/free_fall_euler.ipynb) — numerical simulation of free fall under constant gravity using Euler methods.
+- [Gravity and Orbits](mechanics/gravity_and_orbits.ipynb) — simulation of a star, a planet, and a massless test particle using REBOUND, including trajectory visualization and analysis of changes in orbital elements.
 
 ### Scientific Python
 
@@ -20,6 +22,7 @@ The repository explores physical modeling, numerical methods, data processing, a
 - NumPy — numerical computing
 - Pandas — data processing and analysis
 - Matplotlib — scientific visualization
+- REBOUND — gravitational N-body simulations
 - JupyterLab — interactive scientific computing
 
 ## Getting Started
